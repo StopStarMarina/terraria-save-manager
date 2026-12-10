@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stopstarmarina.github.io/terraria-save-manager/sitemap.xml
